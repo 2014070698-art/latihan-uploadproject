@@ -1,0 +1,47 @@
+body {
+    text-align: center;
+    margin-top: 15%;
+    background-image: url(Screen\ Shot\ 2025-10-16\ at\ 13.20.23.png);
+}
+
+.tabel-mahasiswa {
+  text-align: center;
+  margin: 0 auto; 
+  
+}
+
+fieldset {
+  width: 400px;         /* ubah angka sesuai keinginan */
+  margin: 0 auto;       /* biar fieldset di tengah */
+  background-color: rgb(205, 238, 255); /* opsional: kasih warna biar beda dari background */
+  border-radius: 10px;  /* sudut agak melengkung */
+  padding: 20px;        /* jarak isi dengan tepi fieldset */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* efek bayangan lembut */
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+legend {
+  font-weight: bold;
+}
+
+table {
+  background-color: rgb(205, 238, 255);       /* warna dasar tabel */
+  border-collapse: collapse;     /* biar garis tabel rapi */
+  width: 100%;                   /* atau bisa kamu atur misal 70% */
+}
+
+.save {
+  display: inline-block;
+  background-color: #ffffff; /* button color */
+  color: rgb(0, 0, 0); /* text color */
+  border-radius: 3px; /* rounded corners */
+  text-decoration: none; /* remove underline */
+  transition: 0.3s; /* smooth hover animation */
+  padding-right: 60px;
+  padding-left: 60px;
+  border: 1px solid #2a2b2c;
+}
+
+.save:hover {
+  background-color: #07223d; /* darker when hover */
+  color: white;
+}

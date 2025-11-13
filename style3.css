@@ -1,0 +1,50 @@
+body {
+    text-align: center;
+    margin-top: 10%;
+    margin-left: 15%;
+    margin-right: 15%;
+    background-image: url(Screen\ Shot\ 2025-10-16\ at\ 13.20.23.png);
+}
+
+.tabel-mahasiswa {
+  text-align: center;
+  margin: 0 auto; 
+  background-color: rgb(142, 161, 165);
+  border-radius: 5px;
+  border-color:rgb(175, 181, 223);
+}
+
+th {
+  background-color: rgb(193, 214, 214);  /* warna header tabel (ungu kamu) */
+  color: rgb(0, 0, 0);                         /* warna tulisan header */
+  padding: 8px;
+  border-color:rgb(175, 181, 223);
+}
+
+td {
+  background-color: rgb(231, 255, 255); /* warna sel tabel */
+  padding: 8px;
+  text-align: center;
+  border-color:rgb(175, 181, 223);
+}
+
+tr:hover td {
+  background-color: rgb(255, 255, 255)
+}
+
+a.button {
+  display: inline-block;
+  background-color: #cbe3ff; /* button color */
+  color: rgb(0, 0, 0); /* text color */
+  padding: 10px 20px;
+  border-radius: 8px; /* rounded corners */
+  text-decoration: none; /* remove underline */
+  font-weight: bold;
+  transition: 0.3s; /* smooth hover animation */
+  border: 2px solid #191c1f;
+}
+
+a.button:hover {
+  background-color: #07223d; /* darker when hover */
+  color: white;
+}
